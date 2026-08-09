@@ -7,7 +7,8 @@ import { CallQuote, FEE_FLOOR_PCT, FEE_SPREAD, VenueTier } from "../engine/call"
 // Apps Script web app. Deploy tools/rfq-sheet.gs (instructions in that file),
 // then paste the web-app URL here. While empty, the button falls back to a
 // prefilled email so the page still works.
-export const SHEET_ENDPOINT: string = "";
+export const SHEET_ENDPOINT: string =
+  "https://script.google.com/macros/s/AKfycbx5QKAX7EPtU6jdzZWpW1WlfiV_T5QWPnR4TwU7HCxHWpxDu65PA8Dpolna0KVjUCQYrQ/exec";
 export const CONTACT_EMAIL = "shayon297@gmail.com";
 
 export const usd = (v: number) =>
