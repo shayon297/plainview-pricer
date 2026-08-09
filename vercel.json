@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/ornn/:path*", "destination": "https://api.ornnai.com/:path*" }
+  ]
+}
